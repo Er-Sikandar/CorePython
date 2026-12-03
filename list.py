@@ -1,3 +1,8 @@
+# [] ----> List
+# () ----> Tuples
+# {} ----> Set
+# {} ----> Dictionary (key with value)
+
 mylist = ["apple", "banana", "cherry"]
 print(mylist)
 print(mylist[0])
@@ -53,11 +58,11 @@ clist = ["apple", "banana", "cherry"]
 newCopylist = clist.copy()
 print(newCopylist)
 
-a = {1, 2, 3}
-b = {3, 4, 5}
-print(a | b)             # union: {1, 2, 3, 4, 5}
-print(a & b)             # intersection: {3}
-print(a - b)             # difference: {1, 2}
+
+list1 = ["a", "b", "c"]
+list2 = [1, 2, 3]
+list3 = list1 + list2
+print("List Join: ",list3)
 
 
 #List is a collection which is ordered and changeable. Allows duplicate members.
