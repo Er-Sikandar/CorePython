@@ -159,4 +159,6 @@ print(type(n))
 #python3 --version
 #sudo apt update
 #sudo apt install python3.8-venv
+#sudo apt install python3-venv
+#python3 -m venv myenv //its not working
 
