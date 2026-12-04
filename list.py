@@ -2,7 +2,12 @@
 # () ----> Tuples
 # {} ----> Set
 # {} ----> Dictionary (key with value)
+#An array is a special variable, which can hold more than one value at a time.
+carsArr = ["Ford", "Volvo", "BMW"]
+arr = carsArr[0]
+print(arr)
 
+#List here
 mylist = ["apple", "banana", "cherry"]
 print(mylist)
 print(mylist[0])
